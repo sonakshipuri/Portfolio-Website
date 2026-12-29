@@ -106,17 +106,20 @@ h1 i{font:400 1.32em/.8 var(--script);letter-spacing:0;padding-right:.06em}
 </section>
 
 <style>
-.about{position:relative;background:linear-gradient(180deg,#fdeef0 0%,#fcf4f0 45%,var(--paper) 85%);padding:clamp(72px,10vw,140px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,80px)}
-.about p{font-size:17.5px;line-height:1.65;max-width:40em;text-wrap:balance}.about p+p{margin-top:1.25em}.about h2+div{padding-top:.7em}
-@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}.about p{text-wrap:pretty}}
-.about::before{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url%28%23n%29' opacity='0.14'/%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}.about>*{position:relative}
+.about{background:var(--sand);padding:clamp(56px,7.5vw,108px) var(--pad)}
+.about .card{max-width:1180px;margin:0 auto;background:#fffdf8;box-shadow:0 18px 44px rgba(70,50,30,.18),0 2px 4px rgba(70,50,30,.12);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,5vw,76px);padding:clamp(56px,7vw,100px) clamp(24px,5vw,72px)}
+.about h2+div{padding-top:.5em}
+.about p{font-size:18px;line-height:1.75;max-width:33em;text-wrap:balance}.about p+p{margin-top:1.4em}
+@media(max-width:800px){.about{padding:48px 16px}.about .card{grid-template-columns:minmax(0,1fr);padding:44px 24px 48px}.about p{font-size:17px;line-height:1.7;text-wrap:pretty}}
 </style>
 <section class="about" id="about">
-  <h2>about me.</h2>
-  <div>
-    <p>I study electronics and communication engineering at Jaypee Institute of Information Technology, and most of what I build is machine learning.</p>
-    <p>My projects ask practical questions of untidy data: which loans to approve, when a sensor is misbehaving, which journal entries an auditor should open first. I also <span style="white-space:nowrap">co-authored</span> a paper on using deep learning to fill gaps in <span style="white-space:nowrap">wind-speed</span> data, which will be presented at ICSC&nbsp;2027.</p>
-    <p>In 2026 I was one of 3,000 people selected for Amazon ML Summer School, from more than 134,000 who registered.</p>
+  <div class="card">
+    <h2>about me.</h2>
+    <div>
+      <p>I study electronics and communication engineering at Jaypee Institute of Information Technology, and most of what I build is machine learning.</p>
+      <p>My projects ask practical questions of untidy data: which loans to approve, when a sensor is misbehaving, which journal entries an auditor should open first. I also <span style="white-space:nowrap">co-authored</span> a paper on using deep learning to fill gaps in <span style="white-space:nowrap">wind-speed</span> data, which will be presented at ICSC&nbsp;2027.</p>
+      <p>In 2026 I was one of 3,000 people selected for Amazon ML Summer School, from more than 134,000 who registered.</p>
+    </div>
   </div>
 </section>
 
